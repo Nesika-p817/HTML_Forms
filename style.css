@@ -1,0 +1,168 @@
+body{
+    width:100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg,rgb(121, 3, 75),rgb(224, 185, 185),rgb(110, 7, 85))
+}
+.container
+{
+    height:600px;
+    width: 800px;
+    border: 3px solid wheat;
+    display: flex;
+    
+
+    
+}
+.si
+{
+    margin-left: 20px;
+}
+.img
+{
+    height:600px;
+    width:500px;
+   
+    
+}
+.regform
+{
+    height:600px;
+    width: 800px;
+    padding-left: 20px;
+}
+h2
+{
+font-size:xx-large;
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-style:italic;
+}
+#s,#u
+{
+    color: rgb(255, 32, 32);
+}
+#i,#p
+{
+color:rgb(101, 3, 126);
+}
+#g
+{
+    color: rgb(8, 64, 248);
+}
+.ff input
+{
+height: 20px;
+width: 150px;
+margin-left: 10px;
+ margin-top: 10px;
+
+}
+.ff label{
+    font-family:'Times New Roman', Times, serif;
+    color: rgb(236, 3, 3);
+    font-weight: bold;
+    margin-left: 10px;
+   
+}
+
+.btt
+{
+    height: 30px;
+    width:100px;
+    background: rgb(167, 48, 48);
+    color: white;
+    margin-top: 30px;
+}
+
+.checkbox{
+    height:20px;
+    width: 20px;
+    margin-top: 20px;
+}
+.cb
+{
+    display: flex;
+}
+.para{
+    font-size: 20px;
+    margin-left: 15px;
+}
+.s2
+{
+    margin-left: 5px;
+}
+.s3
+{
+    height: 30px;
+    width:100px;
+    background: green;
+    color: white;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.cont{
+height:400px;
+width:400px;
+border:3px solid rgb(221, 214, 214);
+border-radius: 20%;
+background:transparent;
+}
+.body1:hover 
+{
+    transform: scale(1.1); 
+    /* animation: changecont 2s ease; */
+}
+
+.mail{
+    margin-top: 30px;
+    margin-left: 60px;
+    color: white;
+    font-size: 20px;
+font-weight: bold;
+ font-family: Arial, Helvetica, sans-serif;
+   
+}
+.mail input{
+    height: 30px;
+    width:250px;
+    margin-top: 10px;
+    border-radius: 50px;
+}
+.pw
+{
+ margin-top: 20px;
+ margin-left: 60px;
+ color: white;
+ font-size: 20px;
+font-weight: bold;
+ font-family: Arial, Helvetica, sans-serif;
+ 
+}
+.pw input{
+    height: 30px;
+    width: 250px;
+     margin-top: 10px;
+     border-radius: 50px;
+}
+.login
+{
+    margin-top: 60px;
+    margin-left: 150px;
+    font-size: 30px;
+    color:rgba(255, 255, 255, 0.966);
+    font-weight: bold;
+
+}
+.logb
+{
+    height: 40px;
+    width:150px;
+    background: rgb(42, 161, 38);
+    color:white;
+    margin-top: 30px;
+    margin-left: 120px;
+    border-radius:50px 50px 50px 50px;
+    
+}
